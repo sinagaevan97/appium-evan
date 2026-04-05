@@ -1,0 +1,15 @@
+{
+    // ============================================================
+    // VS Code Java Project Settings
+    // File ini memastikan proyek terdeteksi dengan benar di VS Code
+    // ============================================================
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.test.config": {
+        "name": "Swag Labs Appium Tests",
+        "workingDirectory": "${workspaceFolder}",
+        "vmArgs": ["-ea"]
+    },
+    "java.compile.nullAnalysis.mode": "automatic",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4
+}

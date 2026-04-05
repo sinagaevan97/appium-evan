@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [Swag Labs Android - Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="1" name="SIT Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.evan.appium.tests.CartCheckoutTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="SIT_Checkout"/>
+          <include name="SIT_Finish"/>
+          <include name="SIT_Login"/>
+          <include name="setUp"/>
+          <include name="resetAndLogin"/>
+          <include name="SIT_AddToCart"/>
+          <include name="SIT_Sort"/>
+        </methods>
+      </class> <!-- com.evan.appium.tests.CartCheckoutTest -->
+    </classes>
+  </test> <!-- SIT Tests(failed) -->
+</suite> <!-- Failed suite [Swag Labs Android - Test Suite] -->

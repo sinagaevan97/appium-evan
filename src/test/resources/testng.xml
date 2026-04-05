@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    testng.xml - Konfigurasi Suite Test untuk Swag Labs Android Automation
+    
+    Suite ini menjalankan 3 kelompok test secara berurutan:
+    1. Login Test    - Verifikasi fitur login (positif & negatif)
+    2. Sort Test     - Verifikasi fungsi sort termurah/termahal
+    3. Cart Test     - Verifikasi add to cart hingga checkout
+-->
+<suite name="Swag Labs Android - Test Suite"
+       verbose="2"
+       thread-count="1">
+
+    <!--
+        Listener untuk laporan ExtentReports
+        (Uncomment jika ExtentReports listener sudah dikonfigurasi)
+    -->
+    <!-- <listeners>
+        <listener class-name="com.evan.appium.utils.ExtentReportListener"/>
+    </listeners> -->
+
+    <!-- ============================================================
+         Test Group 1: Login Feature Tests
+         ============================================================ -->
+    <test name="Login Tests" preserve-order="true">
+        <classes>
+            <class name="com.evan.appium.tests.LoginTest">
+                <methods>
+                    <!-- TC-LOGIN-01: Login berhasil (positive) -->
+                    <include name="testLoginSuccess"/>
+                    <!-- TC-LOGIN-02: Password salah (negative) -->
+                    <include name="testLoginWithWrongPassword"/>
+                    <!-- TC-LOGIN-03: Username kosong (negative) -->
+                    <include name="testLoginWithEmptyUsername"/>
+                    <!-- TC-LOGIN-04: Akun terkunci (negative) -->
+                    <include name="testLoginWithLockedAccount"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ============================================================
+         Test Group 2: Sort Product Feature Tests
+         ============================================================ -->
+    <test name="Sort Product Tests" preserve-order="true">
+        <classes>
+            <class name="com.evan.appium.tests.SortProductTest">
+                <methods>
+                    <!-- TC-SORT-01: Sort termurah ke termahal -->
+                    <include name="testSortByPriceLowToHigh"/>
+                    <!-- TC-SORT-02: Sort termahal ke termurah -->
+                    <include name="testSortByPriceHighToLow"/>
+                    <!-- TC-SORT-03: Verifikasi sort tidak terbalik (negative edge case) -->
+                    <include name="testSortLowToHighIsNotReversed"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ============================================================
+         Test Group 3: Cart & Checkout Feature Tests
+         ============================================================ -->
+    <test name="Cart and Checkout Tests" preserve-order="true">
+        <classes>
+            <class name="com.evan.appium.tests.CartCheckoutTest">
+                <methods>
+                    <!-- TC-CART-01: Add satu produk ke cart -->
+                    <include name="testAddSingleProductToCart"/>
+                    <!-- TC-CART-02: Add beberapa produk ke cart -->
+                    <include name="testAddMultipleProductsToCart"/>
+                    <!-- TC-CART-03: Full checkout flow -->
+                    <include name="testFullCheckoutFlow"/>
+                    <!-- TC-CART-04: Checkout tanpa info pengiriman (negative) -->
+                    <include name="testCheckoutWithoutShippingInfo"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+   <!-- ============================================================
+     Test Group 4: System Integration Test (SIT)
+     ============================================================ -->
+<test name="System Integration Test (SIT)" preserve-order="true">
+    <classes>
+        <class name="com.evan.appium.tests.LoginTest">
+            <methods>
+                <include name="testLoginSuccess"/>
+            </methods>
+        </class>
+
+        <class name="com.evan.appium.tests.SortProductTest">
+            <methods>
+                <include name="testSortByPriceLowToHigh"/>
+            </methods>
+        </class>
+
+        <class name="com.evan.appium.tests.CartCheckoutTest">
+            <methods>
+                <include name="testFullCheckoutFlow"/>
+            </methods>
+        </class>
+
+    </classes>
+</test>
+</suite>

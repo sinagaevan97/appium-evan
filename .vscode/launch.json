@@ -1,0 +1,24 @@
+{
+    // ============================================================
+    // VS Code Launch Configuration untuk Debugging Test
+    // Tekan F5 atau gunakan Run & Debug panel untuk menjalankan test
+    // ============================================================
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run All Tests (TestNG Suite)",
+            "request": "launch",
+            "mainClass": "org.testng.TestNG",
+            "args": "src/test/resources/testng.xml",
+            "projectName": "swag-labs-android-automation"
+        },
+        {
+            "type": "java",
+            "name": "Debug Current Test File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "projectName": "swag-labs-android-automation"
+        }
+    ]
+}

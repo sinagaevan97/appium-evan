@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-05T23:18:24 WIB" name="Swag Labs Android - Test Suite" finished-at="2026-04-05T23:23:10 WIB" duration-ms="286024">
+    <groups>
+    </groups>
+    <test started-at="2026-04-05T23:18:24 WIB" name="Login Tests" finished-at="2026-04-05T23:19:08 WIB" duration-ms="44586">
+      <class name="com.evan.appium.tests.LoginTest">
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:18:24 WIB" name="resetToLoginPage" finished-at="2026-04-05T23:18:28 WIB" duration-ms="4468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testLoginSuccess()[pri:1, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:18:28 WIB" name="testLoginSuccess" description="TC-LOGIN-01: Login berhasil dengan kredensial valid" finished-at="2026-04-05T23:18:35 WIB" duration-ms="7022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginSuccess -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:18:35 WIB" name="resetToLoginPage" finished-at="2026-04-05T23:18:40 WIB" duration-ms="4361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testLoginWithWrongPassword()[pri:2, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:18:40 WIB" name="testLoginWithWrongPassword" description="TC-LOGIN-02 [NEGATIVE]: Login gagal dengan password salah" finished-at="2026-04-05T23:18:46 WIB" duration-ms="6647" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithWrongPassword -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:18:46 WIB" name="resetToLoginPage" finished-at="2026-04-05T23:18:51 WIB" duration-ms="4338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testLoginWithEmptyUsername()[pri:3, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:18:51 WIB" name="testLoginWithEmptyUsername" description="TC-LOGIN-03 [NEGATIVE]: Login gagal dengan username kosong" finished-at="2026-04-05T23:18:57 WIB" duration-ms="6415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithEmptyUsername -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:18:57 WIB" name="resetToLoginPage" finished-at="2026-04-05T23:19:02 WIB" duration-ms="4397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testLoginWithLockedAccount()[pri:4, instance:com.evan.appium.tests.LoginTest@6b927fb]" started-at="2026-04-05T23:19:02 WIB" name="testLoginWithLockedAccount" description="TC-LOGIN-04 [NEGATIVE]: Login gagal dengan akun terkunci" finished-at="2026-04-05T23:19:08 WIB" duration-ms="6906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithLockedAccount -->
+      </class> <!-- com.evan.appium.tests.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-05T23:19:08 WIB" name="Sort Product Tests" finished-at="2026-04-05T23:20:05 WIB" duration-ms="56619">
+      <class name="com.evan.appium.tests.SortProductTest">
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.SortProductTest@128d2484]" started-at="2026-04-05T23:19:08 WIB" name="resetAndLogin" finished-at="2026-04-05T23:19:20 WIB" duration-ms="11264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testSortByPriceLowToHigh()[pri:1, instance:com.evan.appium.tests.SortProductTest@128d2484]" started-at="2026-04-05T23:19:20 WIB" name="testSortByPriceLowToHigh" description="TC-SORT-01: Sort produk Termurah ke Termahal" finished-at="2026-04-05T23:19:27 WIB" duration-ms="7720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortByPriceLowToHigh -->
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.SortProductTest@128d2484]" started-at="2026-04-05T23:19:27 WIB" name="resetAndLogin" finished-at="2026-04-05T23:19:39 WIB" duration-ms="11874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testSortByPriceHighToLow()[pri:2, instance:com.evan.appium.tests.SortProductTest@128d2484]" started-at="2026-04-05T23:19:39 WIB" name="testSortByPriceHighToLow" description="TC-SORT-02: Sort produk Termahal ke Termurah" finished-at="2026-04-05T23:19:47 WIB" duration-ms="7918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortByPriceHighToLow -->
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.SortProductTest@128d2484]" started-at="2026-04-05T23:19:47 WIB" name="resetAndLogin" finished-at="2026-04-05T23:19:58 WIB" duration-ms="10778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testSortLowToHighIsNotReversed()[pri:3, instance:com.evan.appium.tests.SortProductTest@128d2484]" started-at="2026-04-05T23:19:58 WIB" name="testSortLowToHighIsNotReversed" description="TC-SORT-03 [NEGATIVE]: Sort Low→High tidak terbalik" finished-at="2026-04-05T23:20:05 WIB" duration-ms="7064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortLowToHighIsNotReversed -->
+      </class> <!-- com.evan.appium.tests.SortProductTest -->
+    </test> <!-- Sort Product Tests -->
+    <test started-at="2026-04-05T23:20:05 WIB" name="Cart and Checkout Tests" finished-at="2026-04-05T23:22:02 WIB" duration-ms="116748">
+      <class name="com.evan.appium.tests.CartCheckoutTest">
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:20:05 WIB" name="resetAndLogin" finished-at="2026-04-05T23:20:16 WIB" duration-ms="11265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testAddSingleProductToCart()[pri:1, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:20:16 WIB" name="testAddSingleProductToCart" description="TC-CART-01: Add 1 produk ke cart" finished-at="2026-04-05T23:20:19 WIB" duration-ms="3012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddSingleProductToCart -->
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:20:19 WIB" name="resetAndLogin" finished-at="2026-04-05T23:20:31 WIB" duration-ms="11417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testAddMultipleProductsToCart()[pri:2, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:20:31 WIB" name="testAddMultipleProductsToCart" description="TC-CART-02: Add beberapa produk ke cart" finished-at="2026-04-05T23:20:47 WIB" duration-ms="16249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddMultipleProductsToCart -->
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:20:47 WIB" name="resetAndLogin" finished-at="2026-04-05T23:20:59 WIB" duration-ms="11750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testFullCheckoutFlow()[pri:3, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:20:59 WIB" name="testFullCheckoutFlow" description="TC-CART-03: Full checkout flow hingga order complete" finished-at="2026-04-05T23:21:24 WIB" duration-ms="24797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFullCheckoutFlow -->
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:21:24 WIB" name="resetAndLogin" finished-at="2026-04-05T23:21:35 WIB" duration-ms="11558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testCheckoutWithoutShippingInfo()[pri:4, instance:com.evan.appium.tests.CartCheckoutTest@14cd1699]" started-at="2026-04-05T23:21:35 WIB" name="testCheckoutWithoutShippingInfo" description="TC-CART-04 [NEGATIVE]: Checkout gagal tanpa info pengiriman" finished-at="2026-04-05T23:22:02 WIB" duration-ms="26697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutWithoutShippingInfo -->
+      </class> <!-- com.evan.appium.tests.CartCheckoutTest -->
+    </test> <!-- Cart and Checkout Tests -->
+    <test started-at="2026-04-05T23:22:02 WIB" name="System Integration Test (SIT)" finished-at="2026-04-05T23:23:10 WIB" duration-ms="68045">
+      <class name="com.evan.appium.tests.CartCheckoutTest">
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.CartCheckoutTest@59474f18]" started-at="2026-04-05T23:22:33 WIB" name="resetAndLogin" finished-at="2026-04-05T23:22:45 WIB" duration-ms="12406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testFullCheckoutFlow()[pri:3, instance:com.evan.appium.tests.CartCheckoutTest@59474f18]" started-at="2026-04-05T23:22:45 WIB" name="testFullCheckoutFlow" description="TC-CART-03: Full checkout flow hingga order complete" finished-at="2026-04-05T23:23:10 WIB" duration-ms="24808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFullCheckoutFlow -->
+      </class> <!-- com.evan.appium.tests.CartCheckoutTest -->
+      <class name="com.evan.appium.tests.SortProductTest">
+        <test-method is-config="true" signature="resetAndLogin()[pri:0, instance:com.evan.appium.tests.SortProductTest@34123d65]" started-at="2026-04-05T23:22:14 WIB" name="resetAndLogin" finished-at="2026-04-05T23:22:26 WIB" duration-ms="11649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAndLogin -->
+        <test-method signature="testSortByPriceLowToHigh()[pri:1, instance:com.evan.appium.tests.SortProductTest@34123d65]" started-at="2026-04-05T23:22:26 WIB" name="testSortByPriceLowToHigh" description="TC-SORT-01: Sort produk Termurah ke Termahal" finished-at="2026-04-05T23:22:33 WIB" duration-ms="6949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortByPriceLowToHigh -->
+      </class> <!-- com.evan.appium.tests.SortProductTest -->
+      <class name="com.evan.appium.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.evan.appium.tests.LoginTest@4802796d]" started-at="2026-04-05T23:18:18 WIB" name="setUp" finished-at="2026-04-05T23:18:24 WIB" duration-ms="5720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.evan.appium.tests.LoginTest@4802796d]" started-at="2026-04-05T23:22:02 WIB" name="resetToLoginPage" finished-at="2026-04-05T23:22:07 WIB" duration-ms="5197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testLoginSuccess()[pri:1, instance:com.evan.appium.tests.LoginTest@4802796d]" started-at="2026-04-05T23:22:07 WIB" name="testLoginSuccess" description="TC-LOGIN-01: Login berhasil dengan kredensial valid" finished-at="2026-04-05T23:22:14 WIB" duration-ms="7033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginSuccess -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.evan.appium.tests.LoginTest@4802796d]" started-at="2026-04-05T23:23:10 WIB" name="tearDown" finished-at="2026-04-05T23:23:11 WIB" duration-ms="853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.evan.appium.tests.LoginTest -->
+    </test> <!-- System Integration Test (SIT) -->
+  </suite> <!-- Swag Labs Android - Test Suite -->
+</testng-results>
