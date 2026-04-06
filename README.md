@@ -37,8 +37,7 @@ Proyek ini adalah automation testing untuk aplikasi **Swag Labs Android** menggu
 > **System Integration Testing (SIT) - Google Spreadsheet**
 >
 > 🔗 **[Lihat Spreadsheet SIT Test Cases](https://docs.google.com/spreadsheets/d/YOUR_SPREADSHEET_ID_HERE/edit?usp=sharing)**
->
-> *(Ganti link di atas dengan link Google Spreadsheet SIT Anda)*
+
 
 Spreadsheet berisi:
 - Daftar lengkap semua test case
